@@ -1,0 +1,56 @@
+body{
+  font-family: sans-serif;
+  
+}
+
+header{
+    text-align: center;
+    background-color: #333832;
+    padding :15px;
+}
+/*Зроби цей сайт красивим 😉*/
+
+img{
+    width: 300px;
+    margin-bottom: 10px;
+}
+
+a{
+    background-color: #0e3b00;
+    color: white;
+    padding: 5px;
+    margin-top: 10px;
+}
+main{
+    text-align: center;
+    background-color: #333832;
+    color: white;
+    padding :50px;
+}
+
+
+footer{
+ 
+    background-color: #333832;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p{
+    color: green;
+    
+}
+
+footer img{
+    width: 60px;
+}
+
+footer a{
+     background-color: #333832;
+}
+
+main img{
+    width:100%;
+    margin-top:50px;
+}
